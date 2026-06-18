@@ -1,0 +1,31 @@
+{
+  "name": "veraharness",
+  "model": {
+    "provider": "bedrock",
+    "modelId": "us.anthropic.claude-haiku-4-5-20251001-v1:0"
+  },
+  "tools": [
+    {
+      "type": "agentcore_browser",
+      "name": "browser",
+      "config": {
+        "agentCoreBrowser": {
+          "browserArn": "<RECORDING_BROWSER_ARN>"
+        }
+      }
+    },
+    {
+      "type": "agentcore_code_interpreter",
+      "name": "code_interpreter",
+      "config": {
+        "agentCoreCodeInterpreter": {
+          "codeInterpreterArn": "<REPORT_CODE_INTERPRETER_ARN>"
+        }
+      }
+    }
+  ],
+  "skills": [],
+  "maxIterations": 75,
+  "timeoutSeconds": 1800,
+  "sessionStoragePath": "/mnt/data"
+}
